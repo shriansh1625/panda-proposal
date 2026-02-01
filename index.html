@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Kung Fu Panda 🐼</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Great+Vibes&family=Nunito:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-shapes" id="shapes"></div>
+
+    <div class="playlist-container">
+        <div class="playlist-header">🎵 <span>Our Songs</span></div>
+        <div class="song-item" onclick="playSong('perfect.mp3', this)"><div class="disc-icon"></div><div class="song-info"><div class="song-title">Perfect</div><div class="song-artist">Ed Sheeran</div></div></div>
+        <div class="song-item" onclick="playSong('kalank.mp3', this)"><div class="disc-icon"></div><div class="song-info"><div class="song-title">Kalank Title Track</div><div class="song-artist">Arijit Singh</div></div></div>
+        <div class="song-item" onclick="playSong('dandelions.mp3', this)"><div class="disc-icon"></div><div class="song-info"><div class="song-title">Dandelions</div><div class="song-artist">Ruth B</div></div></div>
+        <div class="song-item" onclick="playSong('canthelp.mp3', this)"><div class="disc-icon"></div><div class="song-info"><div class="song-title">Can't Help Falling in Love</div><div class="song-artist">Elvis Presley</div></div></div>
+        <div class="song-item" onclick="playSong('loveme.mp3', this)"><div class="disc-icon"></div><div class="song-info"><div class="song-title">Love Me Like You Do</div><div class="song-artist">Ellie Goulding</div></div></div>
+    </div>
+
+    <audio id="audioPlayer"></audio>
+
+    <div class="card" id="mainCard">
+        <h1 id="titleText">Khyati, will you be my Valentine? 🌹</h1>
+        <div class="emoji-wrapper happy" id="emoji">
+            <div class="face">
+                <div class="eyes"><div class="eye left"></div><div class="eye right"></div></div>
+                <div class="cheeks"><div class="cheek"></div><div class="cheek"></div></div>
+                <div class="mouth-wrapper"><div class="mouth"></div></div>
+                <div class="tear left"></div><div class="tear right"></div>
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn-yes" id="yesBtn">YES! ❤️</button>
+            <button class="btn-no" id="noBtn">No</button>
+        </div>
+    </div>
+
+    <div id="doctor-view">
+        <div class="ecg-line"></div>
+        <div class="heart-panda-container">
+            <svg class="anatomical-heart" viewBox="0 0 512 512">
+                <path d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"/>
+            </svg>
+            <img src="https://media.tenor.com/On7msa2h1lQAAAAi/panda-love.gif" class="panda-gif" alt="Panda Love">
+        </div>
+        <div class="doctor-msg">
+            <h2>Patient Report: Shriansh</h2>
+            <p><strong>Diagnosis:</strong> Irrevocably in Love</p>
+            <p><strong>Treatment:</strong> A lifetime with Dr. Khyati (My Panda)</p>
+            <p style="margin-top: 15px; font-size: 0.9rem; font-style: italic;">"You restarted my heart, now you keep it beating."</p>
+        </div>
+    </div>
+
+    <div id="proposal-card">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjNmNG85bm1wMmJ0dXZtdHBhcnRlNmY4Y3BqMXBjMG41a2ZkbjlzciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lcySndwSDLxC4eOU86/giphy.gif" class="proposal-panda" alt="Proposal Panda">
+        <h1>One Last Question...</h1>
+        <p>Dr. Khyati, you've healed my heart. Now I want to give it to you completely.</p>
+        <p style="font-weight: bold; font-size: 1.4rem; color: #ff3b5c;">Will you be my Girlfriend &<br>my Better Half?</p>
+        <button class="proposal-btn" id="proposalBtn">Yes, Forever! 💍</button>
+    </div>
+
+    <div id="letter-overlay">
+        <div class="letter-content" id="letterContent">
+            <div class="letter-header">My Dearest Dr. Khyati</div>
+            <div class="letter-body">
+                <p>I just got to know... I wasn't just losing you... <span class="highlight">I am losing my true self.</span></p>
+                <p>Remember what I was before you? Someone who never believed in love, who had a habit of leaving. But you, Khyati... You opened your heart to me. You gave me a purpose to change. You are the reason I became the man I am today.</p>
+                <p>The transition wasn't easy. I made mistakes, I got angry, and I let external viruses ruin our ecosystem. But I realized that those things were ruining us. So I removed them, and I reclaimed my true self—the committed lover boy you deserve.</p>
+                <p>You said we were too different, but you are wrong. <span class="highlight">Whatever souls are made of, yours and mine are the same.</span> You get insecure because you have high expectations, and you should, because you are a queen who deserves to be treated like a soft baby 🐼.</p>
+                <p>I know I was "too much" sometimes. Too expressive, too obsessed. But tell me, if we weren't meant to be, why did I fall for you so hard on Jan 10, 2022? Why am I still here waiting? I am waiting because you are my life support.</p>
+                <p>I’m not perfect. I have thorns. But for you, I removed them. I want to travel the world with you, build a successful life, and prove to everyone that we stayed and loved harder than before.</p>
+                <p>Every night I talk to you in my imagination. You, in your yellow-black jacket, sitting right in front of me. <span class="highlight">Please, don't let me lose myself again.</span> Be my Valentine, my partner, my Kung Fu Panda, my everything.</p>
+                
+                <div class="signature">I love you, forever.<br>~ Shriansh</div>
+                
+                <img src="https://media.tenor.com/N6Xf9b_q2sQAAAAi/kung-fu-panda-hug.gif" class="kungfu-panda-footer" alt="Kung Fu Panda Hug">
+            </div>
+        </div>
+    </div>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
